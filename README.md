@@ -1,4 +1,4 @@
-# Jed Bobby: Cybersecurity Portfolio
+# My Cybersecurity Portfolio
 
 Welcome to my cybersecurity portfolio.
 
